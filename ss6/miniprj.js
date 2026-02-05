@@ -1,5 +1,4 @@
 let libraries = ["Toán", "Văn", "Anh"];
-
 let chon = 0;
 
 while (chon !== 7) {
@@ -14,7 +13,6 @@ while (chon !== 7) {
         "7. Thoát chương trình\n" +
         "Mời chọn:"
     );
-
     switch (chon) {
 
         case 1:
@@ -88,13 +86,13 @@ while (chon !== 7) {
 
         case 5:
             libraries.reverse();
-            console.log("=== DANH SÁCH SAU KHI ĐẢO ===");
+            console.log("=== DANH SÁCH SAU KHI ĐẢO ====");
             for (let i = 0; i < libraries.length; i++) {
                 console.log(i + ": " + libraries[i]);
             }
             break;
 
-        case 6:
+     case 6:
             let chiNhanh = ["Sách Kỹ Năng", "Truyện Tranh"];
 
             for (let i = 0; i < chiNhanh.length; i++) {
@@ -105,10 +103,11 @@ while (chon !== 7) {
             break;
 
         case 7:
-            alert("Hẹn gặp lại!");
+            alert("Hẹn gặp lại");
             break;
 
         default:
-            alert("Lựa chọn không hợp lệ!");
+            alert("Lựa chọn không hợp lệ");
     }
 }
+
